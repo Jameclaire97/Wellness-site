@@ -1,0 +1,23 @@
+.booking-layout {
+  display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:start;
+}
+.booking-info { }
+.booking-features { display:flex; flex-direction:column; gap:.75rem; margin-bottom:2.5rem; }
+.bf-item { display:flex; align-items:flex-start; gap:.75rem; }
+.bf-icon { color:var(--clay); font-size:.75rem; flex-shrink:0; margin-top:3px; }
+.bf-item p { font-size:.9rem; color:var(--text-mid); line-height:1.6; }
+.booking-meta { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.bm-item {
+  display:flex; align-items:center; gap:.75rem;
+  background:var(--sand); padding:1rem; border:1px solid rgba(194,123,85,.15);
+}
+.bm-item span:first-child { font-size:1.4rem; flex-shrink:0; }
+.bm-item strong { display:block; font-size:.75rem; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--bark); }
+.bm-item span:last-child { font-size:.82rem; color:var(--stone); }
+.booking-success {
+  background:white; border:1px solid rgba(143,175,114,.3);
+  border-left:4px solid var(--moss-light);
+  padding:3rem; text-align:center;
+}
+
+@media(max-width:900px) { .booking-layout { grid-template-columns:1fr; gap:3rem; } }
